@@ -1,0 +1,41 @@
+.expenses-item{
+  border: 2px solid white;
+  background-color: black;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.title{
+  font-size: 20px;
+  font-weight: bold;
+}
+.amount{
+  border: 2px solid white;
+  padding: 5px 10px;
+  font-weight: bold;
+  border-radius: 10px;
+  background-color: white;
+  color: black;
+}
+.date{
+  border: 2px solid white;
+  padding: 5px 15px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: navy;
+}
+.current_date{
+  font-size:  18px;
+  font-weight: bold;
+}
+.month{
+  font-size: 12px;
+  font-weight: bold;
+}
+.year{
+  font-size: 12px;
+  font-weight: bold;
+}

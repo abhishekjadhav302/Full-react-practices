@@ -1,0 +1,22 @@
+.date {
+  border: 2px solid white;
+  padding: 5px 15px;
+  text-align: center;
+  border-radius: 10px;
+  background-color: navy;
+}
+
+.current_date {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.month {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.year {
+  font-size: 12px;
+  font-weight: bold;
+}
